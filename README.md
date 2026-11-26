@@ -11,8 +11,15 @@
 | --- | --- | --- |
 | Paper Toy | PDF, PNG | blank_graphig_paper.zip |
 | Figure | STL 9点 + 組立マニュアル PDF | blank_graphig_figure.zip |
+| Avatar | VRChat / VRM / Warudo 用データ、テクスチャテンプレート、利用ガイド PDF（日英） | blank_graphig_avatar.zip |
 
-アバターのテンプレートは 2026年10月に公開予定です。
+## 季節の衣装
+
+ペーパートイのグラフィグに着せる、季節ごとの衣装です。テンプレートとは別のリリースで配布しています。
+
+| 衣装 | 対象 | ファイル | リリース |
+| --- | --- | --- | --- |
+| Christmas 2026 | Paper Toy | graphig_costume_2026_christmas_paper.zip | [costume-2026-christmas](https://github.com/Nasos-NC/graphig-templates/releases/tag/costume-2026-christmas) |
 
 ## 利用条件
 
@@ -21,6 +28,9 @@
 - - -
 
 Free design templates for GRAPHIG, a square character stylization format by NC Empire. Get the latest files from Releases.
+
+- Templates: Paper Toy (blank_graphig_paper.zip), Figure (blank_graphig_figure.zip), Avatar (blank_graphig_avatar.zip)
+- Seasonal costumes for the paper toy are published as separate releases (see the table above).
 
 Free for non-commercial use under CC BY-NC 4.0. Please read the guidelines before use: https://graphig.jp/guidelines
 
